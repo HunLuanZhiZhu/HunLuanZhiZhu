@@ -1,15 +1,8 @@
-> [!NOTE]
-> **AI-curated from my GitHub projects** · Curation model label: **GPT-6.1 Sol**. Summaries may simplify or omit details. Private projects are shown by name only.
-
 <div align="center">
 
 <img src="./assets/profile-banner.svg" alt="HunLuanZhiZhu AI research and experimental software profile artwork" width="100%" />
 
-<p>
-<a href="https://zyh.sryze.cc/"><img src="https://img.shields.io/badge/EXPLORE_BROWSER_LAB-zyh.sryze.cc-9FF4CB?style=for-the-badge&labelColor=13243B" alt="Browser Lab" /></a>
-<a href="https://github.com/HunLuanZhiZhu?tab=repositories"><img src="https://img.shields.io/badge/PUBLIC_REPOSITORIES-GitHub-91DFFF?style=for-the-badge&logo=github&labelColor=13243B" alt="Public repositories" /></a>
-<a href="./READMEch.md"><img src="https://img.shields.io/badge/中文版-READMEch-BCABFF?style=for-the-badge&labelColor=13243B" alt="中文版" /></a>
-</p>
+<p><a href="https://zyh.sryze.cc/">Browser Lab ↗</a> · <a href="https://github.com/HunLuanZhiZhu?tab=repositories">Repositories</a> · <a href="./READMEch.md">中文版</a></p>
 
 **From ideas to experiments. From experiments to tools.**
 
@@ -46,12 +39,12 @@ Each illustrated card links to a public GitHub repository.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/HunLuanZhiZhu/mini-proxy"><img src="./assets/projects/mini-proxy.svg" alt="mini-proxy public repository illustration" width="100%" /></a>
-<br/><sub>Model API proxy with streaming and request adaptation.</sub>
+<a href="https://github.com/HunLuanZhiZhu/pigs"><img src="./assets/projects/pigs.svg" alt="PIGS — adaptive LLM orchestration" width="100%" /></a>
+<br/><sub>Adaptive LLM orchestration, execution verification and protocol-compatible proxy.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/HunLuanZhiZhu/.agents"><img src="./assets/projects/agents.svg" alt=".agents public repository illustration" width="100%" /></a>
-<br/><sub>Reusable agent skills and research workflows.</sub>
+<a href="https://github.com/HunLuanZhiZhu/mini-proxy"><img src="./assets/projects/mini-proxy.svg" alt="mini-proxy public repository illustration" width="100%" /></a>
+<br/><sub>Model API proxy with streaming and request adaptation.</sub>
 </td>
 </tr>
 <tr>
@@ -87,3 +80,6 @@ Only project names are shown below. No repository links, implementation details 
 <div align="center">
 <sub>Research cycle: question → reproduce → experiment → build → automate</sub>
 </div>
+
+> [!NOTE]
+> **AI-curated from my GitHub projects** · Curation model label: **GPT-6.1 Sol**. Summaries may simplify or omit details. Private projects are shown by name only.

@@ -1,15 +1,8 @@
-> [!NOTE]
-> **由 AI 根据我的 GitHub 项目整理** · 整理模型说明：**GPT-6.1 Sol**。内容为项目方向的概括，可能存在简化或遗漏；私有项目仅公开名称。
-
 <div align="center">
 
 <img src="./assets/profile-banner.svg" alt="HunLuanZhiZhu 的 AI 研究与实验图形主页横幅" width="100%" />
 
-<p>
-<a href="https://zyh.sryze.cc/"><img src="https://img.shields.io/badge/进入_浏览器实验室-zyh.sryze.cc-9FF4CB?style=for-the-badge&labelColor=13243B" alt="浏览器实验室" /></a>
-<a href="https://github.com/HunLuanZhiZhu?tab=repositories"><img src="https://img.shields.io/badge/公开仓库-GitHub-91DFFF?style=for-the-badge&logo=github&labelColor=13243B" alt="公开仓库" /></a>
-<a href="./README.md"><img src="https://img.shields.io/badge/English-README-BCABFF?style=for-the-badge&labelColor=13243B" alt="English" /></a>
-</p>
+<p><a href="https://zyh.sryze.cc/">浏览器实验室 ↗</a> · <a href="https://github.com/HunLuanZhiZhu?tab=repositories">公开仓库</a> · <a href="./README.md">English</a></p>
 
 **让想法有实验，让实验变成工具。**
 
@@ -46,12 +39,12 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/HunLuanZhiZhu/mini-proxy"><img src="./assets/projects/mini-proxy.svg" alt="mini-proxy public repository illustration" width="100%" /></a>
-<br/><sub>大模型接口代理、流式转发与请求适配。</sub>
+<a href="https://github.com/HunLuanZhiZhu/pigs"><img src="./assets/projects/pigs.svg" alt="PIGS — adaptive LLM orchestration" width="100%" /></a>
+<br/><sub>自适应大模型编排、执行验证与协议兼容代理。</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/HunLuanZhiZhu/.agents"><img src="./assets/projects/agents.svg" alt=".agents public repository illustration" width="100%" /></a>
-<br/><sub>可复用的智能体技能与研究工作流。</sub>
+<a href="https://github.com/HunLuanZhiZhu/mini-proxy"><img src="./assets/projects/mini-proxy.svg" alt="mini-proxy public repository illustration" width="100%" /></a>
+<br/><sub>大模型接口代理、流式转发与请求适配。</sub>
 </td>
 </tr>
 <tr>
@@ -87,3 +80,6 @@
 <div align="center">
 <sub>研究路径：提出问题 → 复现验证 → 方法改进 → 工程实现 → 自动化迭代</sub>
 </div>
+
+> [!NOTE]
+> **由 AI 根据我的 GitHub 项目整理** · 整理模型说明：**GPT-6.1 Sol**。内容为项目方向的概括，可能存在简化或遗漏；私有项目仅公开名称。
